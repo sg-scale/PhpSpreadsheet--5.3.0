@@ -1221,16 +1221,16 @@
         },
         {
             "name": "mitoteam/jpgraph",
-            "version": "10.5.1",
+            "version": "v10.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mitoteam/jpgraph.git",
-                "reference": "62f31c43933ff1419e59e68df8e04cd25de93131"
+                "reference": "ac99ac2f98907705f8634ff2358b8e231cf790ee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mitoteam/jpgraph/zipball/62f31c43933ff1419e59e68df8e04cd25de93131",
-                "reference": "62f31c43933ff1419e59e68df8e04cd25de93131",
+                "url": "https://api.github.com/repos/mitoteam/jpgraph/zipball/ac99ac2f98907705f8634ff2358b8e231cf790ee",
+                "reference": "ac99ac2f98907705f8634ff2358b8e231cf790ee",
                 "shasum": ""
             },
             "require": {
@@ -1263,16 +1263,16 @@
                     "role": "Composer package maintenance, PHP-compatibility patches"
                 }
             ],
-            "description": "JpGraph library composer package with PHP 8.5 support",
+            "description": "JpGraph library composer package with PHP 8.6 support",
             "homepage": "https://github.com/mitoteam/jpgraph",
             "keywords": [
                 "jpgraph"
             ],
             "support": {
                 "issues": "https://github.com/mitoteam/jpgraph/issues",
-                "source": "https://github.com/mitoteam/jpgraph/tree/10.5.1"
+                "source": "https://github.com/mitoteam/jpgraph/tree/v10.6.0"
             },
-            "time": "2025-10-14T07:03:12+00:00"
+            "time": "2026-11-24T08:47:37+00:00"
         },
         {
             "name": "mpdf/mpdf",
@@ -5797,5 +5797,5 @@
     "platform-overrides": {
         "php": "8.1.99"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
